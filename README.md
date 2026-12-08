@@ -27,6 +27,4 @@ Get the BIDMC PPG and Respiration Dataset from PhysioNet and place `bidmc_data.m
     python analysis.py
     python demo.py
 
-## Team
-Janani R, Prathiksha M, Dinesh Kumar M (SRMIST).
-My part: [fill in]
+
